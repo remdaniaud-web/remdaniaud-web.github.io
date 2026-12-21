@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ce soir, un film — la roue qui choisit ton film</title>
+<meta name="description" content="Application Android gratuite, sans publicité et sans compte : une roue pour choisir le film du soir et le suivi de tes séries épisode par épisode.">
+<link rel="icon" href="img/icone.png">
+<style>
+:root{--bg:#14101F;--card:#201A31;--ink:#F3EEF9;--mute:#A69CBB;--gold:#F2C14E;--red:#C8243B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+nav{display:flex;justify-content:flex-end;gap:12px;font-size:.9rem}
+nav button{background:none;border:1px solid #3a3052;color:var(--mute);border-radius:99px;padding:4px 12px;cursor:pointer;font:inherit}
+nav button.on{color:var(--ink);border-color:var(--gold)}
+header{display:flex;align-items:center;gap:22px;margin:28px 0 10px;flex-wrap:wrap}
+header img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 30px #0008}
+h1{font-size:2.3rem;line-height:1.1;margin:0}
+.tag{color:var(--gold);font-size:1.15rem;margin:.3em 0 0}
+.badge{display:inline-block;margin-top:18px;background:var(--red);color:#fff;border-radius:12px;padding:10px 18px;font-weight:600;text-decoration:none}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:26px 2px 12px;scroll-snap-type:x mandatory}
+.shots img{height:440px;border-radius:18px;scroll-snap-align:start;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border-radius:16px;padding:6px 20px 14px}
+.card h2{font-size:1.1rem;color:var(--gold);margin:.9em 0 .3em}
+.card p{margin:.3em 0;color:#ddd6e8}
+footer{margin-top:40px;color:var(--mute);font-size:.88rem;border-top:1px solid #2c2440;padding-top:18px}
+footer a{color:var(--gold)}
+[data-l]{display:none}
+html[lang=fr] [data-l=fr],html[lang=en] [data-l=en]{display:revert}
+html[lang=fr] .shots[data-l=fr],html[lang=en] .shots[data-l=en]{display:flex}
+html[lang=fr] .grid[data-l=fr],html[lang=en] .grid[data-l=en]{display:grid}
+</style>
+</head>
+<body>
+<main>
+<nav><button id="b-fr" onclick="setL('fr')">Français</button><button id="b-en" onclick="setL('en')">English</button></nav>
+
+<header>
+<img src="img/icone.png" alt="">
+<div>
+<h1><span data-l="fr">Ce soir, un film</span><span data-l="en">Tonight, a movie</span></h1>
+<p class="tag"><span data-l="fr">La roue choisit ton film. Tes séries, épisode par épisode.</span><span data-l="en">The wheel picks your movie. Your shows, episode by episode.</span></p>
+<span class="badge"><span data-l="fr">Bientôt sur Google Play · Android</span><span data-l="en">Coming soon to Google Play · Android</span></span>
+</div>
+</header>
+
+<div class="shots" data-l="fr"><img src="img/fr-1.jpg" alt="La roue"><img src="img/fr-2.jpg" alt="Fiche d'un film"><img src="img/fr-3.jpg" alt="Séries"><img src="img/fr-4.jpg" alt="Films à voir"><img src="img/fr-5.jpg" alt="Recherche"></div>
+<div class="shots" data-l="en"><img src="img/en-1.jpg" alt="The wheel"><img src="img/en-2.jpg" alt="Movie details"><img src="img/en-3.jpg" alt="Shows"><img src="img/en-4.jpg" alt="Watchlist"><img src="img/en-5.jpg" alt="Search"></div>
+
+<div class="grid" data-l="fr">
+<div class="card"><h2>🎡 La roue à films</h2><p>Nouveautés, mieux notés, Pixar, Ghibli, années 80-90, soirée en famille… Coche tes plateformes : la roue ne propose que ce que tu peux vraiment regarder ce soir.</p></div>
+<div class="card"><h2>📺 Tes séries</h2><p>Le prochain épisode de chaque série, coché d'un geste. Calendrier des sorties et widget pour l'écran d'accueil.</p></div>
+<div class="card"><h2>🍿 Tes films à voir</h2><p>Ta liste avec les plateformes où chaque film est disponible, et un tirage au sort quand tu n'arrives pas à choisir.</p></div>
+<div class="card"><h2>🔎 Une recherche qui trouve tout</h2><p>Films, séries, acteurs, réalisateurs et sagas, même avec une faute de frappe.</p></div>
+<div class="card"><h2>🌍 Partout dans le monde</h2><p>Disponibilités adaptées à ton pays, en 10 langues.</p></div>
+<div class="card"><h2>🔒 Gratuit, sans pub, sans compte</h2><p>Tes listes restent sur ton téléphone. Aucune donnée collectée.</p></div>
+</div>
+<div class="grid" data-l="en">
+<div class="card"><h2>🎡 The movie wheel</h2><p>New releases, top rated, Pixar, Ghibli, 80s &amp; 90s, family night… Tick your streaming services: the wheel only suggests what you can actually watch tonight.</p></div>
+<div class="card"><h2>📺 Your shows</h2><p>The next episode of every show, ticked off in one tap. Release calendar and home screen widget.</p></div>
+<div class="card"><h2>🍿 Your watchlist</h2><p>Your list with the services where each movie is streaming, and a random pick when you can't decide.</p></div>
+<div class="card"><h2>🔎 Search that finds everything</h2><p>Movies, shows, actors, directors and sagas, even with a typo.</p></div>
+<div class="card"><h2>🌍 Worldwide</h2><p>Availability for your country, in 10 languages.</p></div>
+<div class="card"><h2>🔒 Free, no ads, no account</h2><p>Your lists stay on your phone. No data collected.</p></div>
+</div>
+
+<footer>
+<p data-l="fr">Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB. Données de films et séries : <a href="https://www.themoviedb.org">The Movie Database (TMDB)</a>. Disponibilités par pays : JustWatch.</p>
+<p data-l="en">This product uses the TMDB API but is not endorsed or certified by TMDB. Movie and show data: <a href="https://www.themoviedb.org">The Movie Database (TMDB)</a>. Streaming availability: JustWatch.</p>
+<p><a href="confidentialite.html"><span data-l="fr">Politique de confidentialité</span><span data-l="en">Privacy policy</span></a> · Contact : <a href="mailto:antwargame.contact@gmail.com">antwargame.contact@gmail.com</a></p>
+</footer>
+</main>
+<script>
+function setL(l){document.documentElement.lang=l;document.getElementById('b-fr').className=l==='fr'?'on':'';document.getElementById('b-en').className=l==='en'?'on':'';}
+setL((navigator.language||'fr').toLowerCase().startsWith('fr')?'fr':'en');
+</script>
+</body>
+</html>
