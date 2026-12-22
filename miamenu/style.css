@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --f: #F1F6F3; --c: #fff; --e: #10312A; --d: #5C746C; --v: #00805F; }
+@media (prefers-color-scheme: dark) { :root { --f: #0D1B17; --c: #162822; --e: #EAF5F0; --d: #9BB5AB; --v: #5FD9B3; } }
+body { margin: 0; background: var(--f); color: var(--e); font: 17px/1.6 system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: center; padding: 14px; font-size: 15px; }
+a { color: var(--v); }
+nav a[aria-current] { font-weight: 700; text-decoration: none; }
+main { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; }
+section { background: var(--c); border-radius: 24px; padding: 28px 24px; margin-bottom: 24px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 12px 0 18px; }
+h1 small { display: block; font-size: 20px; font-weight: 600; color: var(--d); margin-top: 6px; }
+h2 { font-size: 19px; margin: 24px 0 6px; }
+ul { padding-left: 22px; margin: 6px 0; }
+li { margin: 4px 0; }
+[hidden] { display: none; }
