@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Tout est après le « # » du lien : rien n'arrive à ce site. La page ouvre l'appli, ou le Play Store si elle n'est pas installée. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' https://image.tmdb.org; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Ce soir, un film</title>
+<meta property="og:title" content="🍿 Ce soir, un film">
+<meta property="og:image" content="https://remdaniaud-web.github.io/cesoirunfilm/img/icone.png">
+<link rel="icon" href="../img/icone.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 0,#5B1830,#1C1230 55%,#120B1E) fixed;color:#F3EEF9;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:100%;max-width:400px;padding:28px 22px;text-align:center}
+#p{width:170px;aspect-ratio:2/3;object-fit:cover;border-radius:14px;box-shadow:0 10px 34px #0009}
+#p.ic{width:112px;aspect-ratio:1;border-radius:26px}
+small{display:block;color:#F2C14E;font-weight:600;font-size:1rem;margin-top:18px}
+h1{font-size:1.6rem;line-height:1.2;margin:.2em 0 .3em;overflow-wrap:anywhere}
+q{display:block;font-style:italic;margin:.6em 0;overflow-wrap:anywhere}
+a.b{display:block;margin-top:14px;padding:14px;border-radius:14px;background:#F2C14E;color:#241a05;font-weight:700;text-decoration:none}
+a.b.s{background:none;border:1px solid #5b4d7d;color:#F3EEF9;font-weight:500}
+p{color:#A69CBB;font-size:.9rem;margin-top:18px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<img id="p" class="ic" src="../img/icone.png" alt="">
+<small id="de"></small>
+<h1 id="ti">Ce soir, un film</h1>
+<q id="mo" hidden></q>
+<a class="b" id="ou"></a>
+<a class="b s" id="ps" rel="noreferrer"></a>
+<p id="ex"></p>
+</main>
+<script src="ami.js"></script>
+</body>
+</html>
